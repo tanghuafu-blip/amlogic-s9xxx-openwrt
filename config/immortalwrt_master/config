@@ -8833,7 +8833,7 @@ CONFIG_PACKAGE_whereis=y
 # end of Xorg
 
 # end of Xorg
-CONFIG_PACKAGE_luci-theme-argon=y
+#CONFIG_PACKAGE_luci-theme-argon=y
 CONFIG_PACKAGE_luci-app-oaf=y
 CONFIG_PACKAGE_open-app-filter=y
 CONFIG_PACKAGE_kmod-oaf=y
@@ -8843,3 +8843,6 @@ CONFIG_PACKAGE_luci-proto-openvpn=n
 CONFIG_PACKAGE_kmod-ovpn-backports=y
 CONFIG_PACKAGE_luci-app-openvpn-server=n
 CONFIG_PACKAGE_openvpn-openssl=y
+CONFIG_PACKAGE_luci-app-vantage=y
+CONFIG_PACKAGE_luci-app-vantage-aps=y
+CONFIG_PACKAGE_luci-theme-vantage=y
